@@ -25,3 +25,4 @@ ideas
 *.sln
 *.sw?
 *.tsbuildinfo
+.env

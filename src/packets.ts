@@ -30,4 +30,15 @@ export namespace Packets {
       d: data.data,
     };
   }
+
+  export function isPacket(value: unknown): value is Packets.Packet {
+    return (
+      typeof value === 'object' &&
+      value !== null &&
+      'c' in value &&
+      'ps' in value &&
+      'pu' in value &&
+      'd' in value
+    );
+  }
 }
